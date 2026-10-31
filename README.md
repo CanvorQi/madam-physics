@@ -1,7 +1,7 @@
 # Madam Fizik
 
 Fiziği en basit hâliyle anlatan, etkileşimli araçlı web uygulaması (PWA). Madam Matematik ile aynı kabuğu kullanır.
-Şu an **Genel Fizik I Ders Notları**'ndan **Bölüm 2: Vektörler** (2.1–2.7, 12 ders) hazır; 3 test ve 15 alıştırma probleminin çözümü dahil.
+Şu an **Genel Fizik I Ders Notları**'ndan **Bölüm 2: Vektörler** (2.1–2.7, 12 ders) ve **Bölüm 3: Bir Doğru Boyunca Hareket** (3.1–3.8, 10 ders) hazır; her bölümde 3 test ve alıştırma problemlerinin çözümü dahil.
 
 Kurulum veya derleme adımı yoktur; saf HTML/CSS/JS'dir.
 
@@ -33,6 +33,8 @@ python -m http.server 8000
 | `js/vektor-araclari.js` | Vektör araçları: `vecAdd`, `vecComp`, `vecScale`, `vecDot`, `vecCross` (3B), `vecSum`, `vecCalc` |
 | `js/content/vektorler.js` | Bölüm 2 dersleri + `COURSE` (bölüm listesi) |
 | `js/content/vektorler-testler.js` | Bölüm 2 testleri ve alıştırma problemleri |
+| `js/kinematik-araclari.js` | Kinematik araçları: `kinLine`, `kinXt`, `kinMotion`, `kinFall`, `kinAccPiece` |
+| `js/content/dogrusal-hareket.js`, `-testler.js` | Bölüm 3 dersleri, testleri ve alıştırma problemleri |
 | `js/app.js` | Yönlendirme, sayfalar (`#/vektor` = Vektör Hesap), ilerleme, grafik çizici |
 | `sw.js`, `manifest.json`, `icons/` | PWA |
 

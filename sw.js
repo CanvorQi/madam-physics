@@ -5,7 +5,7 @@
  * Dosyaları değiştirdikten sonra CACHE_NAME sürümünü artır ki kullanıcılar yeni sürümü alsın.
  */
 const CACHE_PREFIX = "madam-fizik-";
-const CACHE_NAME = CACHE_PREFIX + "v1";
+const CACHE_NAME = CACHE_PREFIX + "v2";
 const APP_SHELL = [
     "./",
     "./index.html",
@@ -17,6 +17,9 @@ const APP_SHELL = [
     "./js/vektor-araclari.js",
     "./js/content/vektorler.js",
     "./js/content/vektorler-testler.js",
+    "./js/kinematik-araclari.js",
+    "./js/content/dogrusal-hareket.js",
+    "./js/content/dogrusal-hareket-testler.js",
     "./js/app.js",
     "./icons/icon.svg",
     "./icons/icon-192.png",

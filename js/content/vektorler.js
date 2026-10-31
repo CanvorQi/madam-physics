@@ -393,7 +393,7 @@
         chapters: [
             { no: 1, title: "Ölçme", sub: "Birimler, birim sistemleri, dönüşümler" },
             { no: 2, title: "Vektörler", sub: "7 alt konu · 12 ders", id: "vektorler" },
-            { no: 3, title: "Bir Doğru Boyunca Hareket", sub: "Konum, hız, ivme, serbest düşme" },
+            { no: 3, title: "Bir Doğru Boyunca Hareket", sub: "8 alt konu · 10 ders", id: "dogrusal-hareket" },
             { no: 4, title: "İki ve Üç Boyutta Hareket", sub: "Eğik atış, düzgün çembersel hareket" },
             { no: 5, title: "Kuvvet ve Hareket I", sub: "Newton'un hareket yasaları" },
             { no: 6, title: "Kuvvet ve Hareket II", sub: "Sürtünme, merkezcil kuvvet" },
