@@ -403,6 +403,7 @@
             { no: 10, title: "Dönme", sub: "Açısal kinematik, eylemsizlik momenti" },
             { no: 11, title: "Yuvarlanma, Tork ve Açısal Momentum", sub: "Tork, açısal momentum korunumu" },
             { no: 12, title: "Titreşimler", sub: "Basit harmonik hareket" },
+            { no: 13, title: "Vize Sınavına Hazırlık", sub: "5 alt konu · 10 ders · 5 alıştırma", id: "vize-hazirlik" },
         ],
     };
 })(window);
