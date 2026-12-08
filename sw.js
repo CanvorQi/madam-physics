@@ -5,7 +5,7 @@
  * Dosyaları değiştirdikten sonra CACHE_NAME sürümünü artır ki kullanıcılar yeni sürümü alsın.
  */
 const CACHE_PREFIX = "madam-fizik-";
-const CACHE_NAME = CACHE_PREFIX + "v3";
+const CACHE_NAME = CACHE_PREFIX + "v4";
 const APP_SHELL = [
     "./",
     "./index.html",
@@ -20,6 +20,25 @@ const APP_SHELL = [
     "./js/kinematik-araclari.js",
     "./js/content/dogrusal-hareket.js",
     "./js/content/dogrusal-hareket-testler.js",
+    "./js/mekanik-araclari.js",
+    "./js/content/olcme.js",
+    "./js/content/olcme-testler.js",
+    "./js/content/iki-boyutta-hareket.js",
+    "./js/content/iki-boyutta-hareket-testler.js",
+    "./js/content/kuvvet-hareket-1.js",
+    "./js/content/kuvvet-hareket-1-testler.js",
+    "./js/content/kuvvet-hareket-2.js",
+    "./js/content/kuvvet-hareket-2-testler.js",
+    "./js/content/is-kinetik-enerji.js",
+    "./js/content/is-kinetik-enerji-testler.js",
+    "./js/content/potansiyel-enerji.js",
+    "./js/content/potansiyel-enerji-testler.js",
+    "./js/content/momentum.js",
+    "./js/content/momentum-testler.js",
+    "./js/content/donme.js",
+    "./js/content/donme-testler.js",
+    "./js/content/yuvarlanma-tork.js",
+    "./js/content/yuvarlanma-tork-testler.js",
     "./js/content/vize-hazirlik.js",
     "./img/mikrometre.png",
     "./js/app.js",
